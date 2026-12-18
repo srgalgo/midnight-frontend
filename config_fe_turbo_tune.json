@@ -1,0 +1,270 @@
+{
+  "providerName": "engineio",
+  "gameName": "Turbo Tune: Midnight Drift (50,000x Edition)",
+  "gameID": "turbo_tune",
+  "rtp": 0.963,
+  "numReels": 7,
+  "numRows": [
+    7,
+    7,
+    7,
+    7,
+    7,
+    7,
+    7
+  ],
+  "includePadding": true,
+  "serializedBoard": {
+    "reels": 7,
+    "rows": 9,
+    "paddingRows": [
+      "top",
+      "bottom"
+    ]
+  },
+  "maxWinX": 50000,
+  "maxWinCents": 5000000,
+  "retrigger": false,
+  "winType": "cluster",
+  "minCluster": 5,
+  "betModes": {
+    "base": {
+      "cost": 1.0,
+      "feature": false,
+      "buyBonus": false,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Base",
+      "description": "Standard spin. 3/4/5/6/7 S1 scatters award 10/12/15/20/30 Grip Tune Regular Free Spins (~1 in 210)."
+    },
+    "feature_spin_regular": {
+      "cost": 3.0,
+      "feature": true,
+      "buyBonus": false,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Feature Spin Regular",
+      "description": "4x boosted S1 frequency (~1 in 52) and 2 random spots pre-marked at 2x."
+    },
+    "feature_spin_super": {
+      "cost": 10.0,
+      "feature": true,
+      "buyBonus": false,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Feature Spin Super",
+      "description": "Guaranteed rpmRedline (2-4 wilds at 4x for 4 tumbles) plus boosted S1/S2 odds (~1 in 35)."
+    },
+    "feature_spin_epic": {
+      "cost": 25.0,
+      "feature": true,
+      "buyBonus": false,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Feature Spin Epic",
+      "description": "12 spots pre-marked at 4x. Multi-tier trigger ~1 in 18: Regular 60% / Super 30% / Epic 10%."
+    },
+    "bonus_regular": {
+      "cost": 100.0,
+      "feature": false,
+      "buyBonus": true,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Grip Tune Regular Bonus",
+      "description": "3+ S1 \u2192 12 Regular Free Spins. All 49 spots sticky 2x, doubling up to 256x. No retrigger."
+    },
+    "bonus_super": {
+      "cost": 250.0,
+      "feature": false,
+      "buyBonus": true,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Drift King Super Bonus",
+      "description": "3+ S2 \u2192 10 Super Free Spins. Blank start, sticky spots tripling up to 729x. No retrigger."
+    },
+    "bonus_mystery": {
+      "cost": 180.0,
+      "feature": false,
+      "buyBonus": true,
+      "rtp": 0.963,
+      "max_win": 50000,
+      "title": "Mystery Bonus",
+      "description": "Spin-0 weighted mystery: 55% Regular, 35% Super, 10% Epic Apex. No retrigger."
+    }
+  },
+  "symbols": [
+    {
+      "name": "H1",
+      "kind": "high",
+      "paytable": {
+        "5": 1.0,
+        "6-8": 2.5,
+        "9-12": 5.0,
+        "13+": 15.0
+      }
+    },
+    {
+      "name": "H2",
+      "kind": "high",
+      "paytable": {
+        "5": 0.8,
+        "6-8": 2.0,
+        "9-12": 4.0,
+        "13+": 12.0
+      }
+    },
+    {
+      "name": "H3",
+      "kind": "high",
+      "paytable": {
+        "5": 0.6,
+        "6-8": 1.5,
+        "9-12": 3.0,
+        "13+": 8.0
+      }
+    },
+    {
+      "name": "L1",
+      "kind": "low",
+      "paytable": {
+        "5": 0.4,
+        "6-8": 1.0,
+        "9-12": 2.0,
+        "13+": 5.0
+      }
+    },
+    {
+      "name": "L2",
+      "kind": "low",
+      "paytable": {
+        "5": 0.3,
+        "6-8": 0.8,
+        "9-12": 1.5,
+        "13+": 4.0
+      }
+    },
+    {
+      "name": "L3",
+      "kind": "low",
+      "paytable": {
+        "5": 0.2,
+        "6-8": 0.5,
+        "9-12": 1.2,
+        "13+": 3.0
+      }
+    },
+    {
+      "name": "L4",
+      "kind": "low",
+      "paytable": {
+        "5": 0.1,
+        "6-8": 0.4,
+        "9-12": 1.0,
+        "13+": 2.5
+      }
+    },
+    {
+      "name": "W",
+      "kind": "wild",
+      "special_properties": [
+        "wild"
+      ],
+      "substitutes": [
+        "H1",
+        "H2",
+        "H3",
+        "L1",
+        "L2",
+        "L3",
+        "L4"
+      ]
+    },
+    {
+      "name": "S1",
+      "kind": "scatter",
+      "special_properties": [
+        "scatter"
+      ],
+      "bonusTier": "regular",
+      "bonusName": "Grip Tune Regular Bonus"
+    },
+    {
+      "name": "S2",
+      "kind": "scatter",
+      "special_properties": [
+        "scatter"
+      ],
+      "bonusTier": "super",
+      "bonusName": "Drift King Super Bonus"
+    },
+    {
+      "name": "S3",
+      "kind": "scatter",
+      "special_properties": [
+        "scatter"
+      ],
+      "bonusTier": "epic",
+      "bonusName": "Epic Apex Bonus"
+    }
+  ],
+  "rules": {
+    "freeSpinRetrigger": false,
+    "maxWinCents": 5000000,
+    "maxWinX": 50000,
+    "rtp": 0.963,
+    "grid": "7x7 cluster pays, serialized 7x9 with top and bottom padding",
+    "spotMultipliers": {
+      "baseFeatureRegular": "double up to 256x",
+      "doubleCap": 256,
+      "superEpic": "triple up to 729x",
+      "tripleCap": 729,
+      "tripleSequence": [
+        3,
+        9,
+        27,
+        81,
+        243,
+        729
+      ]
+    },
+    "rpmRedline": {
+      "wildCount": [
+        2,
+        4
+      ],
+      "spotMultiplier": 4,
+      "consecutiveTumbles": 4,
+      "description": "Spawns 2-4 wilds on 4x spots across 4 consecutive tumbles."
+    },
+    "scatterAwards": {
+      "S1": {
+        "3": 10,
+        "4": 12,
+        "5": 15,
+        "6": 20,
+        "7": 30,
+        "tier": "regular"
+      },
+      "S2": {
+        "min": 3,
+        "totalFs": 10,
+        "tier": "super"
+      },
+      "S3": {
+        "min": 3,
+        "totalFs": 12,
+        "tier": "epic"
+      }
+    },
+    "bonusMystery": {
+      "regular": 0.55,
+      "super": 0.35,
+      "epic": 0.1
+    },
+    "featureEpicMix": {
+      "regular": 0.6,
+      "super": 0.3,
+      "epic": 0.1
+    }
+  }
+}
